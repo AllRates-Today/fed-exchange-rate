@@ -32,32 +32,32 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by US Federal Reserve — 22 rates. Updated 2026-12-15.</summary>
+<summary>Table as text: published 2026-12-18 by US Federal Reserve — 22 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | USD | reference | 0.6528 |
-| EUR | USD | reference | 1.079 |
-| GBP | USD | reference | 1.2918 |
-| NZD | USD | reference | 0.5385 |
-| USD | BRL | reference | 5.7299 |
-| USD | CAD | reference | 1.4365 |
-| USD | CHF | reference | 0.8616 |
-| USD | CNY | reference | 6.6808 |
-| USD | DKK | reference | 6.9275 |
-| USD | HKD | reference | 7.8301 |
-| USD | INR | reference | 92.33 |
-| USD | JPY | reference | 161.33 |
-| USD | KRW | reference | 1325.28 |
-| USD | LKR | reference | 332.65 |
-| USD | MXN | reference | 19.839 |
-| USD | MYR | reference | 4.171 |
-| USD | NOK | reference | 9.9651 |
-| USD | SEK | reference | 10.455 |
-| USD | SGD | reference | 1.2969 |
-| USD | THB | reference | 33.96 |
-| USD | TWD | reference | 33.06 |
-| USD | ZAR | reference | 17.4525 |
+| AUD | USD | reference | 0.6475 |
+| EUR | USD | reference | 1.0693 |
+| GBP | USD | reference | 1.2787 |
+| NZD | USD | reference | 0.5363 |
+| USD | BRL | reference | 5.6691 |
+| USD | CAD | reference | 1.4418 |
+| USD | CHF | reference | 0.8683 |
+| USD | CNY | reference | 6.703 |
+| USD | DKK | reference | 6.9912 |
+| USD | HKD | reference | 7.8334 |
+| USD | INR | reference | 92.31 |
+| USD | JPY | reference | 161.67 |
+| USD | KRW | reference | 1341.06 |
+| USD | LKR | reference | 333.13 |
+| USD | MXN | reference | 20.064 |
+| USD | MYR | reference | 4.182 |
+| USD | NOK | reference | 9.9777 |
+| USD | SEK | reference | 10.5236 |
+| USD | SGD | reference | 1.302 |
+| USD | THB | reference | 34.22 |
+| USD | TWD | reference | 33.14 |
+| USD | ZAR | reference | 17.7375 |
 
 </details>
 
